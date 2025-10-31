@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Poly&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root{
+    --primary-color: #61a3ff;
+    --secondary-color: #2f455e;
+    --background: #f6f8fc;
+    --gradient: linear-gradient(90deg, #a5b4fc,#2f455e);
+    --bg-color: #f6f8fc;
+    --box-shadow: 0px 11px 15px -2px rgba(0, 0, 0, 0.2);
+    --box-shadow-1: 0px 5px 5px -3px rgba(0, 0, 0, 0.1);
+    --background-color-one: #ffc0cb;
+    --background-color-two: rgb(172, 170, 255);
+    --background-color-three: #92a5fd;
+    --background-color-four: #ffffff;
+    --background-color-five: #ffc0cb;
+    --background-color-six: #92a5fd;
+    --background-color-seven: #008000;
+    --background-color-eight: #5f9ea0;
+    --background-color-nine: #eaeffa;
+    --background-color-ten: #eaeffa;
+    --background-color-rgba: rgba(247, 126, 5, 0.333);
+    --color-1: #808080;
+    --color-2: #808080;
+    --color-3: #ffff;
+    --color-4: #a8a8aa;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--gradient);
+}
+.kanban{
+    display: flex;
+    gap: 14px;
+    padding: 24px;
+    width: 100%;
+    height:90vh;
+    overflow-y: auto;
+}
+.column{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    height: 100%;
+    overflow-y: auto;
+    background-color: var(--bg-color);
+    border-radius: 5px;
+    box-shadow: var(--box-shadow);
+    padding: 12px;
+    overflow: hidden;
+    position: relative;
+    min-width: 252px;
+}
+.column::after{
+    position: absolute;
+    content:'';
+    height: 5px;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+.column[data-id="1"]::after{
+    background-color: var(--background-color-one);
+}
+.column[data-id="2"]::after{
+    background-color: var(--background-color-two);
+}
+.column[data-id="3"]::after{
+    background-color: var(--background-color-three);
+}
+.column[data-id="4"]::after{
+    background-color: var(--background-color-rgba);
+}
+.column[data-id="5"]::after{
+    background-color: var(--background-color-four);
+}
+.kanban-title{
+    display: flex;
+    justify-content: space-between;
+}
+.kanban-title{
+    font-size: 18px;
+    color: var(--color-1);
+    font-weight: 500;
+}
+.add-card-icon{
+    color: var(--color-2);
+    font-size: 20px;
+    background-color: transparent;
+    cursor: pointer;
+    border: none;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: var(--background-color-four);
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: var(--box-shadow-1);
+    cursor: pointer;
+}
+.badge{
+    color: var(--color-3);
+    width: fit-content;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 12px;
+}
+.badge.hight{
+background-color: var(--background-color-two);
+}
+.badge.midium{
+    background-color: var(--background-color-five);
+}
+.badge.low{
+    background-color: var(--background-color-six);
+}
+.badge.big{
+    background-color: var(--background-color-seven); 
+}
+.badge.biggest{
+    background-color: var(--background-color-eight);
+}
+.icons{
+    display: flex;
+    gap: 18px;
+}
+.icons i{
+    color: var(--color-4);
+}
+.card-infor{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.user img{
+    width: 42px;
+    height: 42px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+.dragging{
+    opacity: 0.5;
+}
+.cards-hover{
+    background-color: var(--background-color-nine);
+    border-radius: 8px;
+}
+*::-webkit-scrollbar{
+    width: 8px;
+}
+
+*::-webkit-scrollbar-track{
+    background-color: var(--background-color-ten);
+    border-radius: 8px;
+}
+*::-webkit-scrollbar-thumb{
+    background-color: var(--primary-color);
+    border-radius: 19px;
+}
+*::-webkit-scrollbar-thumb:hover{
+    background-color: var(--secondary-color);
+}

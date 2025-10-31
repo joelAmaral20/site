@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="kanban drop & drag">
+    <meta name="author" content="Joel Amaral">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./favicon/icons8-kanban-lineal-color-70.png" type="image/png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Kanban site</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="kanban">
+        <!--coluna1-->
+        <div class="column" data-id="1">
+            <div class="kanban-title">
+                <h2>A fazer</h2>
+
+                <button class="add-card-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+            <div class="cards">
+                <div class="card" draggable="true">
+                    <div class="badge hight">
+                        <span>
+                            Alta prioridade
+                        </span>
+                    </div>
+                    <p class="card-title">
+                        Revisar documento
+                    </p>
+                    <div class="card-infor">
+                        <div class="icons">
+                            <p>
+                                <i class="fa-regular fa-comment"></i>
+                                0
+                            </p>
+                            <p>
+                                <i class="fa-solid fa-paperclip"></i>
+                                0
+                            </p>
+                        </div>
+                        <div class="user">
+                            <img src="./src/avatar.png" alt="avatar-girl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--coluna2-->
+        <div class="column" data-id="2">
+            <div class="kanban-title">
+                <h2>front-end</h2>
+
+                <button class="add-card-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+            <div class="cards">
+                <div class="card" draggable="true">
+                    <div class="badge midium">
+                        <span>
+                            Alta prioridade
+                        </span>
+                    </div>
+                    <p class="card-title">
+                        Revisar documento
+                    </p>
+                    <div class="card-infor">
+                        <div class="icons">
+                            <p>
+                                <i class="fa-regular fa-comment"></i>
+                                0
+                            </p>
+                            <p>
+                                <i class="fa-solid fa-paperclip"></i>
+                                0
+                            </p>
+                        </div>
+                        <div class="user">
+                            <img src="./src/avatar2.png" alt="avatar-girl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+         <!--coluna3-->
+        <div class="column" data-id="3">
+            <div class="kanban-title">
+                <h2>back-end</h2>
+
+                <button class="add-card-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+            <div class="cards">
+                <div class="card" draggable="true">
+                    <div class="badge low">
+                        <span>
+                            Alta prioridade
+                        </span>
+                    </div>
+                    <p class="card-title">
+                        Revisar documento
+                    </p>
+                    <div class="card-infor">
+                        <div class="icons">
+                            <p>
+                                <i class="fa-regular fa-comment"></i>
+                                0
+                            </p>
+                            <p>
+                                <i class="fa-solid fa-paperclip"></i>
+                                0
+                            </p>
+                        </div>
+                        <div class="user">
+                            <img src="./src/avatar3.png" alt="avatar-girl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--coluna4-->
+        <div class="column" data-id="4">
+            <div class="kanban-title">
+                <h2>Em teste</h2>
+
+                <button class="add-card-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+            <div class="cards">
+                <div class="card" draggable="true">
+                    <div class="badge big">
+                        <span>
+                            Alta prioridade
+                        </span>
+                    </div>
+                    <p class="card-title">
+                        Revisar documento
+                    </p>
+                    <div class="card-infor">
+                        <div class="icons">
+                            <p>
+                                <i class="fa-regular fa-comment"></i>
+                                0
+                            </p>
+                            <p>
+                                <i class="fa-solid fa-paperclip"></i>
+                                0
+                            </p>
+                        </div>
+                        <div class="user">
+                            <img src="./src/avatar5.png" alt="avatar-girl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--coluna5-->
+        <div class="column" data-id="5">
+            <div class="kanban-title">
+                <h2>Concluido</h2>
+
+                <button class="add-card-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+            <div class="cards">
+                <div class="card" draggable="true">
+                    <div class="badge biggest">
+                        <span>
+                            Alta prioridade
+                        </span>
+                    </div>
+                    <p class="card-title">
+                        Revisar documento
+                    </p>
+                    <div class="card-infor">
+                        <div class="icons">
+                            <p>
+                                <i class="fa-regular fa-comment"></i>
+                                0
+                            </p>
+                            <p>
+                                <i class="fa-solid fa-paperclip"></i>
+                                0
+                            </p>
+                        </div>
+                        <div class="user">
+                            <img src="./src/avatar4.png" alt="avatar-girl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
+<script src="./script.js"></script>
+</body>
+
+  </body>
+</html>
